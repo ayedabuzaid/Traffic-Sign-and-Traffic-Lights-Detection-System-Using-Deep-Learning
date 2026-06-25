@@ -1,0 +1,7 @@
+{
+  "mode": "light",
+  "sound_alerts": true,
+  "detect_traffic_signs": false,
+  "detect_traffic_lights": true,
+  "language": "en"
+}
